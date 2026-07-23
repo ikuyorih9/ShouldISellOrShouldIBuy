@@ -1,10 +1,10 @@
-# ShouldISellOrShouldIBuy
-
 ![ShouldISellOrShouldIBuy](img/banner.png)
 
 <p align="center">
-<img src="https://img.shields.io/badge/.NET-10.0.302-brightgreen?labelColor=brightgreen&color=gray"/>
+<img src="https://img.shields.io/badge/.NET-10.0.302-brightgreen?labelColor=red&color=gray"/>
 <img src="https://img.shields.io/badge/C%23-Language-brightgreen?labelColor=blue&color=gray"/>
+<img src="https://img.shields.io/badge/Windows-11.0-brightgreen?labelColor=yellow&color=grey"/>
+<img src="https://img.shields.io/badge/Completed-Status-brightgreen?labelColor=darkgreen&color=grey"/>
 </p>
 
 # 💻 EXECUÇÃO E COMPILAÇÃO
