@@ -1,5 +1,7 @@
 # ShouldISellOrShouldIBuy
 
+![ShouldISellOrShouldIBuy](img/banner.png)
+
 <p align="center">
 <img src="https://img.shields.io/badge/.NET-10.0.302-brightgreen?labelColor=brightgreen&color=gray"/>
 <img src="https://img.shields.io/badge/C%23-Language-brightgreen?labelColor=blue&color=gray"/>
@@ -171,9 +173,11 @@ Sobre o uso de Inteligência Artificial, alguns pontos são importantes de indic
 
 1. O código foi escrito em C# com .NET, **pela primeira vez pelo desenvolvidor**. Dado o _deadline_ para a execução do projeto, o uso da I.A. para aprender a linguagem foi essencial. Dessa forma, a instalação necessária, a estrutura da linguagem, a definição de classes etc. segue uma padrão ensinado de forma mista, pela I.A. e por fóruns pesquisados.
 
-2. A fim de otimizar o tempo de desenvolvimento do projeto, todo o _Makefile_ foi desenvolvido por I.A., visto que não era parte comprometedora do projeto.
+2. A fim de otimizar o tempo de desenvolvimento do projeto, **todo o _Makefile_ foi desenvolvido por I.A.**, visto que não era parte comprometedora do projeto.
 
-3. A I.A. foi usada, principalmente, como ferramenta de aprendizado. O desenvolvimento lógico foi realizado diretamente pelo desenvolvedor.
+3. A I.A. foi usada, principalmente, como **ferramenta de aprendizado**. O desenvolvimento lógico foi realizado diretamente pelo desenvolvedor.
+
+4. O banner do projeto foi feito com I.A. xD
 
 # 🔗 REFERÊNCIAS
 
@@ -193,7 +197,11 @@ Sobre o uso de Inteligência Artificial, alguns pontos são importantes de indic
 
 ---
 
-<p align="center">
-    <img width=500 src="img/footer.gif">
-    <span>by: Hugo Nakamura :)</span>
-</p>
+<div>
+    <p align="center">
+        <img width=500 src="img/footer.gif">
+    </p>
+    <p align="center">
+        <span>by: Hugo Nakamura :)</span>
+    </p>
+</div>
