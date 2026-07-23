@@ -1,0 +1,12 @@
+{
+    "destination": "hugohiroyuki9@gmail.com",
+    "smtp": {
+        "server": "smtp.gmail.com",
+        "port": 587,
+        "user": "shaopigkiller9@gmail.com",
+        "password": "owjsjbuvyrhjbslq",
+        "ssl": true
+    },
+    "token": "oxcHutvgZghnqtzD2oscFD",
+    "delay": 5000
+}
